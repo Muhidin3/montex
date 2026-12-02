@@ -139,10 +139,10 @@
   },
   "Login": {
     "pageTitle": "Sign in",
-    "heading": "Sign in",
-    "subheading": "Use the account your administrator gave you.",
-    "helpText": "Forgot your password? Ask your administrator to reset it.",
-    "email": "Email",
+    "heading": "Welcome back",
+    "subheading": "Sign in with your staff account to continue to the Montex workspace.",
+    "helpText": "Passwords are reset by your administrator. Contact them to get a new one.",
+    "email": "Work email",
     "emailRequired": "Enter your email",
     "emailInvalid": "Enter a valid email address",
     "password": "Password",
@@ -154,15 +154,17 @@
       "network": "Cannot reach the server. Check your connection and try again.",
       "unexpected": "Sign-in failed. Try again."
     },
-    "tagline": "Garment production, from fabric roll to finished carton.",
-    "footer": "Montex garment factory",
-    "stagesLabel": "Production stages",
-    "stages": {
-      "fabric": "Fabric",
-      "cutting": "Cutting",
-      "sewing": "Sewing",
-      "quality": "Quality",
-      "packing": "Packing"
+    "footer": "Montex garment factory · Authorized personnel only",
+    "emailPlaceholder": "name@montex.com",
+    "passwordPlaceholder": "Enter your password",
+    "forgotPassword": "Forgot password?",
+    "eyebrow": "Montex garment factory",
+    "tagline": "Every piece accounted for, <accent>from fabric roll</accent> to finished carton.",
+    "labels": {
+      "description": "A Montex woven brand label and a care label with laundry symbols",
+      "subline": "GARMENT FACTORY",
+      "composition": "100% cotton",
+      "origin": "Made in Ethiopia"
     }
   },
   "UiKit": {

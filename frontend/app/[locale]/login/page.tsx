@@ -14,22 +14,20 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function LoginPage() {
   const t = await getTranslations("Login");
   return (
-    <div className="flex min-h-screen flex-1" style={{ background: palette.paper[100] }}>
-      <div className="flex flex-1 flex-col">
-        <header className="flex items-center justify-between px-5 py-5 sm:px-10">
-          <span className="lg:invisible">
-            <BrandMark tone="light" />
-          </span>
+    <div className="flex min-h-screen flex-1" style={{ background: palette.paper[0] }}>
+      <div className="flex min-w-0 flex-1 flex-col px-6 py-6 sm:px-10 sm:py-8">
+        <header className="flex items-center justify-between gap-4">
+          <BrandMark tone="light" />
           <LocaleSwitcher />
         </header>
-        <main className="flex flex-1 items-start justify-center px-4 pb-16 pt-[8vh] lg:items-center lg:pt-0">
-          <div className="w-full max-w-[420px]">
+        <main className="flex flex-1 items-center justify-center py-12">
+          <div className="w-full max-w-[400px]">
             <LoginForm />
-            <p className="mt-6 text-center text-[13px]" style={{ color: palette.ink[500] }}>
-              {t("helpText")}
-            </p>
           </div>
         </main>
+        <footer className="text-[13px]" style={{ color: palette.ink[500] }}>
+          {t("footer")}
+        </footer>
       </div>
       <LoginBrandPanel />
     </div>

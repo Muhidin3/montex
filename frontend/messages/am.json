@@ -139,10 +139,10 @@
   },
   "Login": {
     "pageTitle": "ግባ",
-    "heading": "ግባ",
-    "subheading": "አስተዳዳሪው የሰጠዎትን መለያ ይጠቀሙ።",
-    "helpText": "የይለፍ ቃልዎን ረስተዋል? አስተዳዳሪው እንዲቀይርልዎ ይጠይቁ።",
-    "email": "ኢሜይል",
+    "heading": "እንኳን ደህና መጡ",
+    "subheading": "ወደ ሞንቴክስ የሥራ ቦታ ለመግባት በሰራተኛ መለያዎ ይግቡ።",
+    "helpText": "የይለፍ ቃል የሚቀየረው በአስተዳዳሪው ነው። አዲስ ለማግኘት ያነጋግሩት።",
+    "email": "የሥራ ኢሜይል",
     "emailRequired": "ኢሜይልዎን ያስገቡ",
     "emailInvalid": "ትክክለኛ የኢሜይል አድራሻ ያስገቡ",
     "password": "የይለፍ ቃል",
@@ -154,15 +154,17 @@
       "network": "ከአገልጋዩ ጋር መገናኘት አልተቻለም። ግንኙነትዎን አረጋግጠው እንደገና ይሞክሩ።",
       "unexpected": "መግባት አልተሳካም። እንደገና ይሞክሩ።"
     },
-    "tagline": "የልብስ ምርት፣ ከጨርቅ ጥቅል እስከ ተጠናቀቀ ካርቶን።",
-    "footer": "ሞንቴክስ የልብስ ፋብሪካ",
-    "stagesLabel": "የምርት ደረጃዎች",
-    "stages": {
-      "fabric": "ጨርቅ",
-      "cutting": "ቆረጣ",
-      "sewing": "ስፌት",
-      "quality": "ጥራት",
-      "packing": "ማሸግ"
+    "footer": "ሞንቴክስ የልብስ ፋብሪካ · ለተፈቀደላቸው ሰራተኞች ብቻ",
+    "emailPlaceholder": "name@montex.com",
+    "passwordPlaceholder": "የይለፍ ቃልዎን ያስገቡ",
+    "forgotPassword": "የይለፍ ቃል ረስተዋል?",
+    "eyebrow": "ሞንቴክስ የልብስ ፋብሪካ",
+    "tagline": "እያንዳንዱ ፍሬ ይቆጠራል፣ <accent>ከጨርቅ ጥቅል</accent> እስከ ተጠናቀቀ ካርቶን።",
+    "labels": {
+      "description": "የሞንቴክስ የምርት መለያ እና የእጥበት ምልክቶች ያሉት የእንክብካቤ መለያ",
+      "subline": "የልብስ ፋብሪካ",
+      "composition": "100% ጥጥ",
+      "origin": "በኢትዮጵያ የተሰራ"
     }
   },
   "UiKit": {

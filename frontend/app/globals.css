@@ -19,7 +19,7 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
-:focus-visible {
+:where(a, summary, [tabindex]):focus-visible {
   outline: 2px solid var(--erp-color-primary, #2254c5);
   outline-offset: 2px;
 }
