@@ -1,0 +1,481 @@
+{
+  "App": {
+    "name": "Montex"
+  },
+  "Shell": {
+    "mainNavigation": "ዋና ማውጫ",
+    "openNavigation": "ማውጫውን ክፈት",
+    "collapseNavigation": "ማውጫውን አሳንስ",
+    "back": "ተመለስ",
+    "connection": {
+      "online": "ተገናኝቷል",
+      "offline": "ግንኙነት የለም",
+      "offlineBanner": "ግንኙነት የለም። ያስገቡት መረጃ በዚህ ገጽ ላይ ተቀምጧል፣ ግን ግንኙነቱ እስኪመለስ ድረስ መላክ አይቻልም።"
+    },
+    "locale": {
+      "label": "ቋንቋ",
+      "en": "EN",
+      "am": "አማ"
+    },
+    "account": {
+      "menuLabel": "የ{name} መለያ ምናሌ",
+      "signOut": "ውጣ",
+      "signOutError": "መውጣት አልተሳካም። እንደገና ይሞክሩ።",
+      "signOutNetworkError": "ከአገልጋዩ ጋር መገናኘት አልተቻለም። ግንኙነትዎን አረጋግጠው እንደገና ይሞክሩ።"
+    }
+  },
+  "Navigation": {
+    "groups": {
+      "production": "ምርት",
+      "stores": "መጋዘኖች እና ወጪ",
+      "people": "ሰራተኞች",
+      "insight": "ሪፖርቶች",
+      "administration": "አስተዳደር"
+    },
+    "items": {
+      "overview": "አጠቃላይ እይታ",
+      "fabricStore": "የጨርቅ መጋዘን",
+      "cutting": "ቆረጣ",
+      "bundling": "ጥቅል ዝግጅት",
+      "sewing": "የስፌት መስመሮች",
+      "quality": "የጥራት ቁጥጥር",
+      "finishing": "ማጠናቀቂያ",
+      "packing": "ማሸግ",
+      "finishedGoods": "ያለቁ ምርቶች",
+      "defects": "ጉድለቶች",
+      "reconciliation": "ማስታረቅ",
+      "trims": "የመለዋወጫ መጋዘን",
+      "costing": "የወጪ ስሌት",
+      "employees": "ሰራተኞች",
+      "attendance": "መገኘት",
+      "leave": "ፈቃድ",
+      "payroll": "ደመወዝ",
+      "reports": "ሪፖርቶች",
+      "users": "ተጠቃሚዎች እና ሚናዎች",
+      "masterData": "መሰረታዊ መረጃ",
+      "auditLog": "የኦዲት መዝገብ",
+      "settings": "ቅንብሮች"
+    }
+  },
+  "Overview": {
+    "pageTitle": "አጠቃላይ እይታ",
+    "greeting": "እንኳን ደህና መጡ፣ {name}",
+    "description": "የዛሬው የፋብሪካ ሥራ።",
+    "emptyTitle": "እስካሁን የሚገኙ ክፍሎች የሉም",
+    "emptyDescription": "መለያዎ ፈቃድ ሲሰጠው ክፍሎቹ በምናሌው ላይ ይታያሉ።"
+  },
+  "Status": {
+    "record": {
+      "draft": "ረቂቅ",
+      "submitted": "ገብቷል",
+      "locked": "ተቆልፏል",
+      "correctionRequested": "እርማት ተጠይቋል",
+      "corrected": "ታርሟል",
+      "cancelled": "ተሰርዟል"
+    },
+    "handover": {
+      "pending": "ተቀባዩን በመጠበቅ ላይ",
+      "confirmed": "ተረጋግጧል",
+      "disputed": "ልዩነት አለ"
+    }
+  },
+  "Units": {
+    "kg": "ኪ.ግ",
+    "m": "ሜ",
+    "pcs": "ፍሬ",
+    "rolls": "ጥቅል",
+    "bundles": "ጥቅሎች",
+    "cartons": "ካርቶን",
+    "etb": "ብር",
+    "minutes": "ደቂቃ"
+  },
+  "Feedback": {
+    "error": {
+      "title": "ችግር ተፈጥሯል",
+      "description": "መረጃውን መጫን አልተቻለም። ምንም ነገር አልተቀየረም።"
+    },
+    "forbidden": {
+      "title": "ፈቃድ የለዎትም",
+      "description": "መለያዎ ይህንን ለማየት ፈቃድ የለውም። ፈቃድ ከፈለጉ አስተዳዳሪውን ይጠይቁ።"
+    },
+    "network": {
+      "title": "ከአገልጋዩ ጋር መገናኘት አልተቻለም",
+      "description": "ግንኙነቱን አረጋግጠው እንደገና ይሞክሩ።"
+    },
+    "retry": "እንደገና ሞክር",
+    "reference": "ማጣቀሻ፦ {reference}"
+  },
+  "Table": {
+    "emptyTitle": "ምንም መዝገብ የለም",
+    "range": "{from}–{to} ከ{total}",
+    "previous": "ቀዳሚ",
+    "next": "ቀጣይ",
+    "resetFilters": "ማጣሪያዎችን አጽዳ"
+  },
+  "Record": {
+    "createdBy": "በ{name} የተፈጠረ",
+    "submittedBy": "በ{name} የገባ · <time></time>",
+    "version": "እትም {version}",
+    "editWindow": {
+      "open": "ለተጨማሪ {minutes} ደቂቃ ማስተካከል ይቻላል",
+      "closed": "የማስተካከያ ጊዜው አልፏል"
+    }
+  },
+  "Handover": {
+    "sent": "የተላከ",
+    "received": "የተቀበለ",
+    "awaiting": "ቆጠራ በመጠበቅ ላይ",
+    "variance": "ልዩነት"
+  },
+  "ReasonModal": {
+    "cancel": "ተመለስ",
+    "label": "ምክንያት",
+    "required": "ምክንያት ያስገቡ"
+  },
+  "Keypad": {
+    "decimalPoint": "የአስርዮሽ ነጥብ",
+    "backspace": "የመጨረሻውን አሃዝ ሰርዝ",
+    "clear": "አጽዳ"
+  },
+  "Login": {
+    "pageTitle": "ግባ",
+    "heading": "ግባ",
+    "subheading": "አስተዳዳሪው የሰጠዎትን መለያ ይጠቀሙ።",
+    "helpText": "የይለፍ ቃልዎን ረስተዋል? አስተዳዳሪው እንዲቀይርልዎ ይጠይቁ።",
+    "email": "ኢሜይል",
+    "emailRequired": "ኢሜይልዎን ያስገቡ",
+    "emailInvalid": "ትክክለኛ የኢሜይል አድራሻ ያስገቡ",
+    "password": "የይለፍ ቃል",
+    "passwordRequired": "የይለፍ ቃልዎን ያስገቡ",
+    "submit": "ግባ",
+    "errors": {
+      "invalidCredentials": "ኢሜይል ወይም የይለፍ ቃል ትክክል አይደለም",
+      "tooManyAttempts": "ብዙ የመግቢያ ሙከራዎች ተደርገዋል። ጥቂት ደቂቃዎች ጠብቀው እንደገና ይሞክሩ።",
+      "network": "ከአገልጋዩ ጋር መገናኘት አልተቻለም። ግንኙነትዎን አረጋግጠው እንደገና ይሞክሩ።",
+      "unexpected": "መግባት አልተሳካም። እንደገና ይሞክሩ።"
+    },
+    "tagline": "የልብስ ምርት፣ ከጨርቅ ጥቅል እስከ ተጠናቀቀ ካርቶን።",
+    "footer": "ሞንቴክስ የልብስ ፋብሪካ",
+    "stagesLabel": "የምርት ደረጃዎች",
+    "stages": {
+      "fabric": "ጨርቅ",
+      "cutting": "ቆረጣ",
+      "sewing": "ስፌት",
+      "quality": "ጥራት",
+      "packing": "ማሸግ"
+    }
+  },
+  "UiKit": {
+    "pageTitle": "የUI ግምገማ",
+    "description": "ሁሉም የጋራ ክፍሎች በአንድ ቦታ። እያንዳንዱን ክፍል ምልክት ያድርጉ እና መቀየር የሚፈልጉትን ይጻፉ፤ ከዚያ ግምገማውን ቀድተው በውይይቱ ላይ ይለጥፉ። በምርት አካባቢ አይገኝም።",
+    "review": {
+      "heading": "የእርስዎ ግምገማ",
+      "unreviewed": "አልተገመገመም",
+      "approved": "ጥሩ ነው",
+      "changesRequested": "ለውጥ ያስፈልጋል",
+      "noteLabel": "ለ{section} ማስታወሻ",
+      "notePlaceholder": "ምን መቀየር አለበት? ለምሳሌ፦ አዝራሮቹን ክብ አድርግ፣ ጥቁር አረንጓዴ ተጠቀም…",
+      "reportTitle": "የUI ግምገማ",
+      "copied": "ግምገማው ተቀድቷል። በውይይቱ ላይ ይለጥፉት።",
+      "copyFailed": "መቅዳት አልተቻለም። ጽሑፉን በእጅ ይምረጡ።",
+      "progress": "ከ{total} ክፍሎች {reviewed} ተገምግመዋል",
+      "changesCount": "{count, plural, =0 {ምንም ለውጥ አልተጠየቀም} other {# ክፍሎች ለውጥ ያስፈልጋቸዋል}}",
+      "clearConfirm": "ሁሉንም ምልክቶች እና ማስታወሻዎች ላጽዳ?",
+      "clear": "አጽዳ",
+      "keep": "ተው",
+      "copy": "ግምገማውን ቅዳ"
+    },
+    "sections": {
+      "colors": {
+        "title": "ቀለሞች",
+        "description": "ሙሉው የቀለም ስብስብ እና የሁኔታ ቀለሞች።"
+      },
+      "typography": {
+        "title": "ፊደላት",
+        "description": "የፊደል መጠኖች፣ የላቲን እና የግዕዝ ፊደላት፣ የቁጥሮች አሰላለፍ።"
+      },
+      "surfaces": {
+        "title": "ገጽታዎች",
+        "description": "ዳራዎች፣ ካርዶች፣ ድንበሮች፣ ማዕዘኖች እና ጥላ።"
+      },
+      "shell": {
+        "title": "የመተግበሪያ ቅርፊት",
+        "description": "የጎን ምናሌ፣ ራስጌ፣ አርማ፣ የግንኙነት ምልክት፣ የቋንቋ መቀየሪያ እና የመለያ ምናሌ።"
+      },
+      "pageHeader": {
+        "title": "የገጽ ራስጌ",
+        "description": "ርዕስ፣ መግለጫ፣ ተግባራት እና የመዝገብ ዝርዝሮች በረቂቅ፣ በገባ እና በተቆለፈ ሁኔታ።"
+      },
+      "statCards": {
+        "title": "የአሃዝ ካርዶች",
+        "description": "ነጠላ የአፈጻጸም አሃዞች።"
+      },
+      "dataTable": {
+        "title": "የመረጃ ሰንጠረዥ",
+        "description": "ሰንጠረዦች ከገጽ አከፋፈል እና ከባዶ፣ ስህተት እና መጫኛ ሁኔታዎች ጋር።"
+      },
+      "filterBar": {
+        "title": "የማጣሪያ መስመር",
+        "description": "ከሰንጠረዥ በላይ ፍለጋ እና ማጣሪያዎች።"
+      },
+      "statusTags": {
+        "title": "የሁኔታ መለያዎች",
+        "description": "የመዝገብ፣ የርክክብ እና አጠቃላይ መለያዎች።"
+      },
+      "quantities": {
+        "title": "መጠኖች",
+        "description": "ክብደት፣ ርዝመት፣ ብዛት እና ገንዘብ ከመለኪያቸው ጋር።"
+      },
+      "dates": {
+        "title": "ቀናት እና ሰዓቶች",
+        "description": "የሥራ ቀናት እና ጊዜዎች በግሪጎሪያን እና በኢትዮጵያ አቆጣጠር።"
+      },
+      "handover": {
+        "title": "የርክክብ ቆጠራ",
+        "description": "የላኪ እና የተቀባይ ቆጠራ ከልዩነቱ ጋር።"
+      },
+      "forms": {
+        "title": "የቅጽ መቆጣጠሪያዎች",
+        "description": "ግብዓቶች፣ ምርጫዎች፣ የቁጥር መስኮች፣ መራጮች እና የማረጋገጫ መልዕክቶች።"
+      },
+      "buttons": {
+        "title": "አዝራሮች",
+        "description": "የአዝራር አይነቶች፣ ሁኔታዎች እና መጠኖች።"
+      },
+      "dialogs": {
+        "title": "መስኮቶች እና መልዕክቶች",
+        "description": "የምክንያት መስኮት፣ አጭር መልዕክቶች እና ማሳወቂያዎች። ለመክፈት አዝራሮቹን ይጫኑ።"
+      },
+      "states": {
+        "title": "ባዶ እና የስህተት ሁኔታዎች",
+        "description": "መረጃ፣ ፈቃድ ወይም ግንኙነት ሳይኖር ገጹ የሚያሳየው።"
+      },
+      "alerts": {
+        "title": "ማሳሰቢያዎች",
+        "description": "በገጽ ውስጥ የሚታዩ መልዕክቶች።"
+      },
+      "keypad": {
+        "title": "የቁጥር ሰሌዳ",
+        "description": "ለወለል ታብሌቶች የቁጥር ሰሌዳ፣ ለፍሬዎች እና ለክብደት።"
+      },
+      "floorTiles": {
+        "title": "የወለል ተግባር ሰሌዳዎች",
+        "description": "በወለል መነሻ ገጽ ላይ ያሉ ትላልቅ ሰሌዳዎች።"
+      },
+      "floorLayout": {
+        "title": "የወለል አቀማመጥ",
+        "description": "ሙሉ የታብሌት ገጽ በታብሌት ስፋት።"
+      },
+      "login": {
+        "title": "የመግቢያ ቅጽ",
+        "description": "በመግቢያ ገጹ ላይ የሚታየው የመግቢያ ካርድ።"
+      }
+    },
+    "foundations": {
+      "families": {
+        "navy": "ባሕር ሰማያዊ (የጎን ምናሌ)",
+        "blue": "ሰማያዊ (ዋና ቀለም)",
+        "gold": "ወርቃማ (ለሞንቴክስ ስም ብቻ)",
+        "ink": "ቀለም (ጽሑፍ)",
+        "paper": "ወረቀት (ዳራ እና ድንበር)",
+        "green": "አረንጓዴ (ስኬት)",
+        "amber": "ብርቱካናማ (ማስጠንቀቂያ)",
+        "red": "ቀይ (ስህተት)",
+        "teal": "ሰማያዊ አረንጓዴ (የታረመ)"
+      },
+      "tones": "የሁኔታ ቀለሞች",
+      "toneNames": {
+        "neutral": "ገለልተኛ",
+        "info": "መረጃ",
+        "success": "ስኬት",
+        "warning": "ማስጠንቀቂያ",
+        "danger": "አደጋ",
+        "ink": "ጥቁር",
+        "teal": "ሰማያዊ አረንጓዴ"
+      },
+      "toneUses": {
+        "neutral": "ረቂቅ",
+        "info": "የገባ፣ በሂደት ላይ",
+        "success": "የተረጋገጠ፣ በገደብ ውስጥ",
+        "warning": "በመጠበቅ ላይ፣ ትኩረት ያስፈልጋል",
+        "danger": "ልዩነት ያለው፣ የተሰረዘ",
+        "ink": "የተቆለፈ",
+        "teal": "የታረመ"
+      },
+      "type": {
+        "pageTitle": "የገጽ ርዕስ",
+        "sectionTitle": "የክፍል ርዕስ",
+        "body": "ዋና ጽሑፍ",
+        "secondary": "ሁለተኛ ደረጃ",
+        "caption": "መግለጫ",
+        "metric": "አሃዝ",
+        "sample": "ለቆረጣ የወጣ ጨርቅ",
+        "tabular": "ቁጥሮች በአምድ ይሰለፋሉ"
+      },
+      "surfaces": {
+        "page": "የገጽ ዳራ",
+        "card": "ካርድ",
+        "inset": "የውስጥ ቦታ",
+        "elevated": "ብቅ ባይ መስኮት",
+        "sidebar": "የጎን ምናሌ",
+        "radii": "የማዕዘን ክብነት፦ 6 px ትንሽ፣ 8 px መቆጣጠሪያዎች፣ 12 px ካርዶች።"
+      }
+    },
+    "shell": {
+      "note": "ይህ ገጽ ራሱ በመተግበሪያው ቅርፊት ውስጥ ነው። የጎን ምናሌውን ከላይ ግራ ባለው አዝራር ያሳንሱ፤ መስኮቱን ከ992 px በታች ሲያጠቡ የሚንሸራተተው ምናሌ ይታያል።",
+      "brandDark": "አርማ በጨለማ ላይ",
+      "brandLight": "አርማ በብርሃን ላይ",
+      "connection": "የግንኙነት ምልክት",
+      "language": "የቋንቋ መቀየሪያ",
+      "account": "የመለያ ምናሌ (ይጫኑት)"
+    },
+    "sample": {
+      "userName": "አበበ ከበደ",
+      "roleName": "የጨርቅ መጋዘን ኃላፊ",
+      "receiptTitle": "የጨርቅ ገቢ",
+      "receiptDescription": "ከአቅራቢ የመጣ የቁምጣ ጨርቅ፣ 150 ጥቅሎች።",
+      "fabric": "የቁምጣ ጨርቅ",
+      "selection": "6 ጥቅሎች ይታያሉ"
+    },
+    "actions": {
+      "export": "ላክ",
+      "requestCorrection": "እርማት ጠይቅ",
+      "addRoll": "ጥቅል ጨምር",
+      "saveDraft": "ረቂቅ አስቀምጥ",
+      "submit": "አስገባ",
+      "cancelDocument": "ሰነዱን ሰርዝ"
+    },
+    "pageHeader": {
+      "submitted": "የገባ፣ በማስተካከያ ጊዜ ውስጥ",
+      "draft": "ረቂቅ",
+      "locked": "የተቆለፈ፣ በኢትዮጵያ አቆጣጠር"
+    },
+    "stats": {
+      "declared": "የተገለጸ ክብደት",
+      "declaredNote": "ከአቅራቢው የማሸጊያ ዝርዝር",
+      "measured": "የተለካ ክብደት",
+      "measuredNote": "በገቢ ጊዜ የጥቅሎች ክብደት ድምር",
+      "rolls": "የገቡ ጥቅሎች",
+      "variance": "ልዩነት",
+      "varianceNote": "ከተፈቀደው ገደብ ውጭ"
+    },
+    "columns": {
+      "roll": "የጥቅል ቁ.",
+      "fabric": "የጨርቅ አይነት",
+      "color": "የቀለም ኮድ",
+      "weight": "ክብደት",
+      "length": "ርዝመት",
+      "received": "የገባበት",
+      "status": "ሁኔታ"
+    },
+    "table": {
+      "cursor": "ቀዳሚ / ቀጣይ",
+      "offset": "የገጽ ቁጥሮች እና ምርጫ",
+      "empty": "ባዶ",
+      "error": "ስህተት",
+      "loading": "በመጫን ላይ"
+    },
+    "empty": {
+      "title": "እስካሁን ጥቅል የለም",
+      "description": "የዚህን ገቢ ጥቅሎች ሲመዘኑ ያስገቡ።"
+    },
+    "filters": {
+      "search": "የጥቅል ቁጥር ፈልግ",
+      "status": "ሁኔታ",
+      "select": "ይምረጡ"
+    },
+    "tags": {
+      "record": "የመዝገብ ሁኔታ",
+      "handover": "ርክክብ",
+      "free": "አጠቃላይ",
+      "bGrade": "ሁለተኛ ደረጃ",
+      "inProgress": "በሂደት ላይ"
+    },
+    "quantities": {
+      "regular": "መደበኛ",
+      "emphasis": "ጎልቶ የሚታይ"
+    },
+    "dates": {
+      "gregorian": "ግሪጎሪያን",
+      "ethiopic": "ኢትዮጵያ",
+      "note": "ሰዓቶች ሁልጊዜ በአዲስ አበባ ሰዓት ይታያሉ።"
+    },
+    "handover": {
+      "note": "ልዩነቱ ዜሮ ካልሆነ በቀይ ይታያል።"
+    },
+    "form": {
+      "weightHelp": "ጥቅሉን በመጋዘኑ ሚዛን ይመዝኑ።",
+      "lengthError": "በሜትር ለሚለካ ጨርቅ ርዝመት ያስፈልጋል።"
+    },
+    "forms": {
+      "multiSelect": "በርካታ ቀለሞች",
+      "date": "ቀን",
+      "time": "ሰዓት",
+      "disabled": "ሊቀየር የማይችል መስክ",
+      "remarks": "አስተያየት",
+      "unit": "መለኪያ",
+      "checkbox": "ትርፉን ወደ መጋዘን መልስ",
+      "switch": "ማሳሰቢያዎችን በኢሜይል ላክልኝ"
+    },
+    "buttons": {
+      "kinds": "አይነቶች",
+      "link": "ማገናኛ",
+      "states": "በመጫን ላይ እና የተሰናከለ",
+      "sizes": "መጠኖች",
+      "small": "ትንሽ",
+      "middle": "መደበኛ",
+      "large": "ትልቅ"
+    },
+    "dialogs": {
+      "cancelWithError": "ሰርዝ (አይሳካም)",
+      "cancelDescription": "መሰረዝ ሰነዱን በታሪክ ውስጥ ያቆየዋል፣ ግን በክምችት ላይ ያለውን ውጤት ያስወግዳል።",
+      "saved": "ተቀምጧል",
+      "successMessage": "የስኬት መልዕክት",
+      "failed": "አገልጋዩ ጥያቄውን አልተቀበለም። ምንም አልተቀየረም።",
+      "errorMessage": "የስህተት መልዕክት",
+      "notification": "ማሳወቂያ",
+      "notificationTitle": "በርክክቡ ላይ ልዩነት አለ",
+      "notificationBody": "ጥራት ቁጥጥር ለHO-2026-00231 1,188 ፍሬ ቆጥሯል፤ መስመር 3 1,200 ፍሬ ልኳል።"
+    },
+    "reason": {
+      "description": "ይህ መዝገብ ተቆልፏል። ስህተቱን ይግለጹ፤ አጽዳቂው ለውጡን ይገመግማል።",
+      "confirm": "ጥያቄ ላክ"
+    },
+    "alerts": {
+      "info": "ጥቅሎቹ በተመዘኑበት ቅደም ተከተል ተዘርዝረዋል።",
+      "success": "ገቢ FR-2026-00015 ገብቷል።",
+      "warningTitle": "የባች ክብደት ከገደብ ውጭ ነው",
+      "warningBody": "የወጣው ክብደት ከገባው በ3.820 ኪ.ግ ያንሳል። ባቹን ከመዝጋትዎ በፊት ልዩነቱን ያብራሩ።",
+      "error": "ይህ መዝገብ ከከፈቱት በኋላ ተቀይሯል። የቅርብ ጊዜውን ለማየት እንደገና ይጫኑ።",
+      "banner": "ግንኙነት የለም። ግንኙነቱ እስኪመለስ ምንም መላክ አይቻልም።"
+    },
+    "keypad": {
+      "pieces": "ሙሉ ፍሬዎች",
+      "weight": "ክብደት በሶስት አስርዮሽ"
+    },
+    "login": {
+      "note": "ይህ እውነተኛው ቅጽ ነው፤ እዚህ መግባት ኤፒአዩን ይጠራል።"
+    },
+    "floor": {
+      "pageTitle": "የወለል አቀማመጥ",
+      "frameTitle": "የወለል አቀማመጥ ቅድመ እይታ",
+      "title": "የሰዓት ምርት",
+      "context": "መስመር 3 · ሎት CL-2026-00042",
+      "hourSlot": "ሰዓት",
+      "output": "በዚህ ሰዓት የተጠናቀቁ ፍሬዎች",
+      "pieces": "ፍሬ",
+      "submit": "ሰዓቱን አስገባ",
+      "offlineHint": "ግንኙነት የለም። ግንኙነቱ ሲመለስ ያስገቡ።",
+      "otherTasks": "ሌሎች ተግባራት",
+      "tiles": {
+        "hourly": "የሰዓት ምርት",
+        "hourlyDescription": "በሰዓት የተጠናቀቁ ፍሬዎችን ይመዝግቡ",
+        "missing": "1 ሰዓት ጎድሏል",
+        "handover": "ወደ ጥራት ቁጥጥር ላክ",
+        "handoverDescription": "የተጠናቀቁ ጥቅሎችን አስረክብ",
+        "defects": "ጉድለቶችን መዝግብ",
+        "defectsDescription": "በመስመሩ ላይ የተገኙ ጉድለቶች"
+      }
+    }
+  }
+}

@@ -1,4 +1,9 @@
 import type { NextConfig } from "next";
+import createNextIntlPlugin from "next-intl/plugin";
+
+const withNextIntl = createNextIntlPlugin();
+
+const devApiOrigin = process.env.DEV_API_ORIGIN;
 
 const nextConfig: NextConfig = {
   /* config options here */
@@ -15,6 +20,12 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  async rewrites() {
+    if (devApiOrigin === undefined) {
+      return [];
+    }
+    return [{ source: "/api/:path*", destination: `${devApiOrigin}/api/:path*` }];
+  },
 };
 
-export default nextConfig;
+export default withNextIntl(nextConfig);

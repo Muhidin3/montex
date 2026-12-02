@@ -1,0 +1,481 @@
+{
+  "App": {
+    "name": "Montex"
+  },
+  "Shell": {
+    "mainNavigation": "Main navigation",
+    "openNavigation": "Open navigation",
+    "collapseNavigation": "Collapse navigation",
+    "back": "Back",
+    "connection": {
+      "online": "Online",
+      "offline": "Offline",
+      "offlineBanner": "No connection. Your typed values are kept on this screen, but nothing can be submitted until the connection returns."
+    },
+    "locale": {
+      "label": "Language",
+      "en": "EN",
+      "am": "አማ"
+    },
+    "account": {
+      "menuLabel": "Account menu for {name}",
+      "signOut": "Sign out",
+      "signOutError": "Sign-out failed. Try again.",
+      "signOutNetworkError": "Cannot reach the server. Check your connection and try again."
+    }
+  },
+  "Navigation": {
+    "groups": {
+      "production": "Production",
+      "stores": "Stores & costing",
+      "people": "People",
+      "insight": "Insight",
+      "administration": "Administration"
+    },
+    "items": {
+      "overview": "Overview",
+      "fabricStore": "Fabric store",
+      "cutting": "Cutting",
+      "bundling": "Bundling",
+      "sewing": "Sewing lines",
+      "quality": "Quality control",
+      "finishing": "Finishing",
+      "packing": "Packing",
+      "finishedGoods": "Finished goods",
+      "defects": "Defects",
+      "reconciliation": "Reconciliation",
+      "trims": "Trims store",
+      "costing": "Costing",
+      "employees": "Employees",
+      "attendance": "Attendance",
+      "leave": "Leave",
+      "payroll": "Payroll",
+      "reports": "Reports",
+      "users": "Users & roles",
+      "masterData": "Master data",
+      "auditLog": "Audit log",
+      "settings": "Settings"
+    }
+  },
+  "Overview": {
+    "pageTitle": "Overview",
+    "greeting": "Welcome, {name}",
+    "description": "Today's work across the factory.",
+    "emptyTitle": "No modules available yet",
+    "emptyDescription": "Modules appear in the menu as soon as your account is given access to them."
+  },
+  "Status": {
+    "record": {
+      "draft": "Draft",
+      "submitted": "Submitted",
+      "locked": "Locked",
+      "correctionRequested": "Correction requested",
+      "corrected": "Corrected",
+      "cancelled": "Cancelled"
+    },
+    "handover": {
+      "pending": "Awaiting receiver",
+      "confirmed": "Confirmed",
+      "disputed": "Disputed"
+    }
+  },
+  "Units": {
+    "kg": "kg",
+    "m": "m",
+    "pcs": "pcs",
+    "rolls": "rolls",
+    "bundles": "bundles",
+    "cartons": "cartons",
+    "etb": "ETB",
+    "minutes": "min"
+  },
+  "Feedback": {
+    "error": {
+      "title": "Something went wrong",
+      "description": "The data could not be loaded. Nothing was changed."
+    },
+    "forbidden": {
+      "title": "No access",
+      "description": "Your account does not have permission to see this. Ask an administrator if you need access."
+    },
+    "network": {
+      "title": "Cannot reach the server",
+      "description": "Check the connection and try again."
+    },
+    "retry": "Try again",
+    "reference": "Reference: {reference}"
+  },
+  "Table": {
+    "emptyTitle": "No records",
+    "range": "{from}–{to} of {total}",
+    "previous": "Previous",
+    "next": "Next",
+    "resetFilters": "Reset filters"
+  },
+  "Record": {
+    "createdBy": "Created by {name}",
+    "submittedBy": "Submitted by {name} · <time></time>",
+    "version": "Version {version}",
+    "editWindow": {
+      "open": "Editable for {minutes, plural, one {# more minute} other {# more minutes}}",
+      "closed": "Edit window closed"
+    }
+  },
+  "Handover": {
+    "sent": "Sent",
+    "received": "Received",
+    "awaiting": "Awaiting count",
+    "variance": "Difference"
+  },
+  "ReasonModal": {
+    "cancel": "Back",
+    "label": "Reason",
+    "required": "Enter a reason"
+  },
+  "Keypad": {
+    "decimalPoint": "Decimal point",
+    "backspace": "Delete last digit",
+    "clear": "Clear"
+  },
+  "Login": {
+    "pageTitle": "Sign in",
+    "heading": "Sign in",
+    "subheading": "Use the account your administrator gave you.",
+    "helpText": "Forgot your password? Ask your administrator to reset it.",
+    "email": "Email",
+    "emailRequired": "Enter your email",
+    "emailInvalid": "Enter a valid email address",
+    "password": "Password",
+    "passwordRequired": "Enter your password",
+    "submit": "Sign in",
+    "errors": {
+      "invalidCredentials": "Email or password is incorrect",
+      "tooManyAttempts": "Too many sign-in attempts. Wait a few minutes and try again.",
+      "network": "Cannot reach the server. Check your connection and try again.",
+      "unexpected": "Sign-in failed. Try again."
+    },
+    "tagline": "Garment production, from fabric roll to finished carton.",
+    "footer": "Montex garment factory",
+    "stagesLabel": "Production stages",
+    "stages": {
+      "fabric": "Fabric",
+      "cutting": "Cutting",
+      "sewing": "Sewing",
+      "quality": "Quality",
+      "packing": "Packing"
+    }
+  },
+  "UiKit": {
+    "pageTitle": "UI review",
+    "description": "Every shared component in one place. Mark each section and write what you want changed, then copy the review and paste it into the chat. Not available in production.",
+    "review": {
+      "heading": "Your review",
+      "unreviewed": "Not reviewed",
+      "approved": "Looks good",
+      "changesRequested": "Needs change",
+      "noteLabel": "Notes for {section}",
+      "notePlaceholder": "What should change? For example: make the buttons rounder, use a darker green, remove the dot in tags…",
+      "reportTitle": "UI review",
+      "copied": "Review copied. Paste it into the chat.",
+      "copyFailed": "Could not copy. Select the text manually instead.",
+      "progress": "{reviewed} of {total} sections reviewed",
+      "changesCount": "{count, plural, =0 {No changes requested} one {# section needs changes} other {# sections need changes}}",
+      "clearConfirm": "Clear every mark and note?",
+      "clear": "Clear",
+      "keep": "Keep",
+      "copy": "Copy review"
+    },
+    "sections": {
+      "colors": {
+        "title": "Colors",
+        "description": "The full palette and the status tones built from it."
+      },
+      "typography": {
+        "title": "Typography",
+        "description": "Type sizes, the Latin and Ethiopic fonts, and number alignment."
+      },
+      "surfaces": {
+        "title": "Surfaces",
+        "description": "Backgrounds, cards, borders, radii and shadow."
+      },
+      "shell": {
+        "title": "App shell",
+        "description": "Sidebar, header, logo, connection indicator, language switch and account menu."
+      },
+      "pageHeader": {
+        "title": "Page header",
+        "description": "Title, description, actions and record details in draft, submitted and locked states."
+      },
+      "statCards": {
+        "title": "Stat cards",
+        "description": "Single KPI values, including an out-of-tolerance value."
+      },
+      "dataTable": {
+        "title": "Data table",
+        "description": "Tables with both kinds of paging and the empty, error and loading states."
+      },
+      "filterBar": {
+        "title": "Filter bar",
+        "description": "Search and filters above a table."
+      },
+      "statusTags": {
+        "title": "Status tags",
+        "description": "Record lifecycle, handover and general-purpose tags."
+      },
+      "quantities": {
+        "title": "Quantities",
+        "description": "Weights, lengths, counts and money with their units."
+      },
+      "dates": {
+        "title": "Dates and times",
+        "description": "Business dates and timestamps in the Gregorian and Ethiopian calendars."
+      },
+      "handover": {
+        "title": "Handover counts",
+        "description": "Sender and receiver counts with the difference."
+      },
+      "forms": {
+        "title": "Form controls",
+        "description": "Inputs, selects, number fields, pickers and validation messages."
+      },
+      "buttons": {
+        "title": "Buttons",
+        "description": "Button kinds, states and sizes."
+      },
+      "dialogs": {
+        "title": "Dialogs and messages",
+        "description": "Reason popup, toast messages and notifications. Click the buttons to open them."
+      },
+      "states": {
+        "title": "Empty and error states",
+        "description": "What a screen shows when there is no data, an error, no access or no connection."
+      },
+      "alerts": {
+        "title": "Alerts",
+        "description": "Inline messages inside a page."
+      },
+      "keypad": {
+        "title": "Numeric keypad",
+        "description": "On-screen keypad for floor tablets, for whole pieces and for weights."
+      },
+      "floorTiles": {
+        "title": "Floor task tiles",
+        "description": "Large tiles on the floor home screen."
+      },
+      "floorLayout": {
+        "title": "Floor layout",
+        "description": "A complete tablet screen, shown at tablet width."
+      },
+      "login": {
+        "title": "Sign-in form",
+        "description": "The sign-in card as it appears on the login page."
+      }
+    },
+    "foundations": {
+      "families": {
+        "navy": "Navy (sidebar and dark surfaces)",
+        "blue": "Blue (accent)",
+        "gold": "Gold (Montex brand only)",
+        "ink": "Ink (text)",
+        "paper": "Paper (backgrounds and borders)",
+        "green": "Green (success)",
+        "amber": "Amber (warning)",
+        "red": "Red (error)",
+        "teal": "Teal (corrected)"
+      },
+      "tones": "Status tones",
+      "toneNames": {
+        "neutral": "Neutral",
+        "info": "Info",
+        "success": "Success",
+        "warning": "Warning",
+        "danger": "Danger",
+        "ink": "Ink",
+        "teal": "Teal"
+      },
+      "toneUses": {
+        "neutral": "Draft",
+        "info": "Submitted, in progress",
+        "success": "Confirmed, within tolerance",
+        "warning": "Waiting, needs attention",
+        "danger": "Disputed, cancelled",
+        "ink": "Locked",
+        "teal": "Corrected"
+      },
+      "type": {
+        "pageTitle": "Page title",
+        "sectionTitle": "Section title",
+        "body": "Body",
+        "secondary": "Secondary",
+        "caption": "Caption",
+        "metric": "Metric",
+        "sample": "Fabric issued to cutting",
+        "tabular": "Numbers line up in columns"
+      },
+      "surfaces": {
+        "page": "Page background",
+        "card": "Card",
+        "inset": "Inset area",
+        "elevated": "Popup and dropdown",
+        "sidebar": "Sidebar",
+        "radii": "Corner radius: 6 px small, 8 px controls, 12 px cards."
+      }
+    },
+    "shell": {
+      "note": "This page itself is inside the app shell. Collapse the sidebar with the button at the top left, and make the window narrower than 992 px to see the drawer.",
+      "brandDark": "Logo on dark",
+      "brandLight": "Logo on light",
+      "connection": "Connection indicator",
+      "language": "Language switch",
+      "account": "Account menu (click it)"
+    },
+    "sample": {
+      "userName": "Abebe Kebede",
+      "roleName": "Fabric store manager",
+      "receiptTitle": "Fabric receipt",
+      "receiptDescription": "Supplier delivery of short fabric, 150 rolls.",
+      "fabric": "Short fabric",
+      "selection": "6 rolls shown"
+    },
+    "actions": {
+      "export": "Export",
+      "requestCorrection": "Request correction",
+      "addRoll": "Add roll",
+      "saveDraft": "Save draft",
+      "submit": "Submit",
+      "cancelDocument": "Cancel document"
+    },
+    "pageHeader": {
+      "submitted": "Submitted, inside the edit window",
+      "draft": "Draft",
+      "locked": "Locked, Ethiopian calendar"
+    },
+    "stats": {
+      "declared": "Declared weight",
+      "declaredNote": "From supplier packing list",
+      "measured": "Measured weight",
+      "measuredNote": "Sum of roll weights at receipt",
+      "rolls": "Rolls received",
+      "variance": "Variance",
+      "varianceNote": "Outside tolerance"
+    },
+    "columns": {
+      "roll": "Roll no.",
+      "fabric": "Fabric type",
+      "color": "Color code",
+      "weight": "Weight",
+      "length": "Length",
+      "received": "Received",
+      "status": "Status"
+    },
+    "table": {
+      "cursor": "Previous / next paging",
+      "offset": "Page numbers and selection",
+      "empty": "Empty",
+      "error": "Error",
+      "loading": "Loading"
+    },
+    "empty": {
+      "title": "No rolls yet",
+      "description": "Add the rolls of this receipt as they are weighed."
+    },
+    "filters": {
+      "search": "Search roll number",
+      "status": "Status",
+      "select": "Select"
+    },
+    "tags": {
+      "record": "Record lifecycle",
+      "handover": "Handover",
+      "free": "General purpose",
+      "bGrade": "B-grade",
+      "inProgress": "In progress"
+    },
+    "quantities": {
+      "regular": "Regular",
+      "emphasis": "Emphasised"
+    },
+    "dates": {
+      "gregorian": "Gregorian",
+      "ethiopic": "Ethiopian",
+      "note": "Times are always shown in Addis Ababa time. Switch the language to see the Amharic month names."
+    },
+    "handover": {
+      "note": "The difference turns red whenever it is not zero."
+    },
+    "form": {
+      "weightHelp": "Weigh the roll on the store scale.",
+      "lengthError": "Length is required for meter-based fabric."
+    },
+    "forms": {
+      "multiSelect": "Several colors",
+      "date": "Date",
+      "time": "Time",
+      "disabled": "Read-only field",
+      "remarks": "Remarks",
+      "unit": "Unit",
+      "checkbox": "Return leftover to store",
+      "switch": "Email me alerts"
+    },
+    "buttons": {
+      "kinds": "Kinds",
+      "link": "Link",
+      "states": "Loading and disabled",
+      "sizes": "Sizes",
+      "small": "Small",
+      "middle": "Default",
+      "large": "Large"
+    },
+    "dialogs": {
+      "cancelWithError": "Cancel (fails)",
+      "cancelDescription": "Cancelling keeps the document in history but removes its effect on stock.",
+      "saved": "Saved",
+      "successMessage": "Success message",
+      "failed": "The server rejected the request. Nothing was changed.",
+      "errorMessage": "Error message",
+      "notification": "Notification",
+      "notificationTitle": "Handover disputed",
+      "notificationBody": "QC counted 1,188 pcs for HO-2026-00231; Line 3 sent 1,200 pcs."
+    },
+    "reason": {
+      "description": "This record is locked. Describe what is wrong; an approver will review the change.",
+      "confirm": "Send request"
+    },
+    "alerts": {
+      "info": "Rolls are listed in the order they were weighed.",
+      "success": "Receipt FR-2026-00015 submitted.",
+      "warningTitle": "Batch weight outside tolerance",
+      "warningBody": "Issued weight is 3.820 kg below the received weight. Explain the difference before closing the batch.",
+      "error": "This record changed since you opened it. Reload to see the latest version.",
+      "banner": "No connection. Nothing can be submitted until the connection returns."
+    },
+    "keypad": {
+      "pieces": "Whole pieces",
+      "weight": "Weight with three decimals"
+    },
+    "login": {
+      "note": "This is the real form; signing in here calls the API."
+    },
+    "floor": {
+      "pageTitle": "Floor layout",
+      "frameTitle": "Floor layout preview",
+      "title": "Hourly output",
+      "context": "Line 3 · Lot CL-2026-00042",
+      "hourSlot": "Hour",
+      "output": "Pieces completed this hour",
+      "pieces": "pcs",
+      "submit": "Submit hour",
+      "offlineHint": "No connection. Submit when the connection returns.",
+      "otherTasks": "Other tasks",
+      "tiles": {
+        "hourly": "Hourly output",
+        "hourlyDescription": "Record pieces completed per hour",
+        "missing": "1 hour missing",
+        "handover": "Send to QC",
+        "handoverDescription": "Hand over finished bundles",
+        "defects": "Record defects",
+        "defectsDescription": "Defects found on the line"
+      }
+    }
+  }
+}
