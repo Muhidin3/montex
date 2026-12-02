@@ -5,6 +5,7 @@ import type {
 } from '../../src/generated/prisma/client.js';
 import {
   createTestClient,
+  expectViolation,
   inRolledBackTransaction,
   tokenHash,
   uniqueSuffix,
@@ -51,19 +52,6 @@ function session(
     expiresAt: new Date(createdAt.getTime() + 8 * HOUR_MS),
     ...overrides,
   };
-}
-
-async function expectViolation(
-  operation: Promise<unknown>,
-  constraint: string,
-): Promise<void> {
-  const error: unknown = await operation.then(
-    () => undefined,
-    (reason: unknown) => reason,
-  );
-  expect(error, `expected ${constraint} to be violated`).toBeInstanceOf(Error);
-  const details = JSON.stringify(error, Object.getOwnPropertyNames(error));
-  expect(details).toContain(constraint);
 }
 
 describe('identity schema constraints', () => {
@@ -176,7 +164,7 @@ describe('identity schema constraints', () => {
         const email = `${'a'.repeat(250)}@example.com`;
         await expectViolation(
           tx.user.create({ data: humanUser({ email }) }),
-          'email',
+          'too long for the column',
         );
       });
     });
@@ -187,7 +175,7 @@ describe('identity schema constraints', () => {
         await tx.user.create({ data: humanUser({ email }) });
         await expectViolation(
           tx.user.create({ data: humanUser({ email }) }),
-          'email',
+          'users_email_key',
         );
       });
     });
@@ -439,7 +427,7 @@ describe('identity schema constraints', () => {
         });
         await expectViolation(
           tx.session.create({ data: session(user.id, { tokenHash: hash }) }),
-          'token_hash',
+          'sessions_token_hash_key',
         );
       });
     });

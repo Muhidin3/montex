@@ -47,6 +47,8 @@ Join tables are named `<a>_<b>` in plural form (`user_roles`, `role_permissions`
 
 `Float` is never used. Percentages are computed, not stored, except in snapshots.
 
+JSON columns hold objects only (`jsonb_typeof(...) = 'object'` check). To leave a nullable JSON column empty, write `Prisma.DbNull`; a plain `null` from Prisma stores a JSON `null` value and is rejected by the check.
+
 ## 5. Standard columns
 
 | Table kind | Columns |
@@ -61,6 +63,7 @@ Exceptions:
 - `permissions` is a catalog synced from code at deploy time: `created_at` and `retired_at` only.
 - Join tables record when and by whom the link was made (`assigned_at` and `assigned_by_id`, or `granted_at` and `granted_by_id`).
 - `sessions` is operational data with its own lifecycle columns.
+- `audit_logs` uses `actor_id` instead of `created_by_id`; it is null only for events without a known user, such as a failed login with an unknown email. `session_id` has no foreign key so that expired sessions can be purged without touching the audit trail. The primary key is `(id, created_at)` so the table can later be partitioned by month without changing its key.
 
 Actions taken by migrations, deploy-time syncs, and background jobs are attributed to the **system user**: a row in `users` with id `00000000-0000-7000-8000-000000000001` and `is_system = true`. It has no password and cannot log in. This keeps `created_by_id` mandatory everywhere.
 
@@ -73,7 +76,7 @@ Actions taken by migrations, deploy-time syncs, and background jobs are attribut
 ## 7. Records that must not change
 
 - Posted transactions are never deleted or edited in place. They are cancelled with a reason, reversed with a compensating row, or changed through the correction workflow (ARCHITECTURE §7.6).
-- Ledger and audit tables are append-only. The application database role has no `UPDATE` or `DELETE` on them.
+- Ledger and audit tables are append-only, enforced by `BEFORE UPDATE OR DELETE` and `BEFORE TRUNCATE` triggers that raise an error (see `audit_logs_prevent_modification`). Revoking privileges alone is not enough while the application role owns the tables. Once production uses a separate migration role, the runtime role also gets no `UPDATE`, `DELETE`, or `TRUNCATE` on these tables.
 - Master data is deactivated, never deleted. Tables whose rows must never be deleted (starting with `users`) get a `BEFORE DELETE` and `BEFORE TRUNCATE` trigger that raises an error, because a foreign key does not stop deleting a row that only references itself.
 - Values that later master-data edits must not rewrite (SAM, unit cost, rates) are copied into the transaction as `*_snapshot` columns.
 
@@ -84,5 +87,7 @@ Actions taken by migrations, deploy-time syncs, and background jobs are attribut
 3. Review the SQL for data loss, table rewrites, long locks, and index builds on large tables.
 4. Add the `CHECK` constraints, partial indexes, and grants that Prisma cannot generate.
 5. `pnpm db:migrate` to apply locally, then run the integration tests.
+
+Let Prisma name migration folders. Migrations run in folder-name order, so a hand-picked timestamp can make a new migration sort before an older one. Before committing, check that the new folder sorts last in `prisma/migrations/`.
 
 Never edit a migration that has been applied anywhere else. Migrations are forward-only. Renames and drops follow expand → migrate → contract across releases.

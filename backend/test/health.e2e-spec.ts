@@ -1,49 +1,27 @@
-import { Test } from '@nestjs/testing';
-import type { INestApplication } from '@nestjs/common';
+import type { NestExpressApplication } from '@nestjs/platform-express';
 import request from 'supertest';
-import type { App } from 'supertest/types.js';
-import { AppModule } from '../src/app.module.js';
-import { configureApp } from '../src/app.setup.js';
-import { ENV } from '../src/config/config.module.js';
-import { parseEnv, type Env } from '../src/config/env.js';
-
-async function createApp(env: Env): Promise<INestApplication<App>> {
-  const moduleRef = await Test.createTestingModule({
-    imports: [AppModule],
-  })
-    .overrideProvider(ENV)
-    .useValue(env)
-    .compile();
-  const app = moduleRef.createNestApplication<INestApplication<App>>({
-    logger: false,
-  });
-  configureApp(app);
-  await app.init();
-  return app;
-}
+import { createTestApp } from './test-app.js';
 
 describe('Health (e2e)', () => {
-  const env = parseEnv(process.env);
-
   describe('with a reachable database', () => {
-    let app: INestApplication<App>;
+    let app: NestExpressApplication;
 
     beforeAll(async () => {
-      app = await createApp(env);
+      app = await createTestApp();
     });
 
     afterAll(async () => {
       await app.close();
     });
 
-    it('GET /api/v1/health returns ok', async () => {
+    it('GET /api/v1/health returns ok without a session', async () => {
       await request(app.getHttpServer())
         .get('/api/v1/health')
         .expect(200)
         .expect({ status: 'ok' });
     });
 
-    it('GET /api/v1/health/ready returns ok', async () => {
+    it('GET /api/v1/health/ready returns ok without a session', async () => {
       await request(app.getHttpServer())
         .get('/api/v1/health/ready')
         .expect(200)
@@ -53,14 +31,20 @@ describe('Health (e2e)', () => {
     it('does not serve routes outside the versioned prefix', async () => {
       await request(app.getHttpServer()).get('/health').expect(404);
     });
+
+    it('returns the standard error body for unknown API routes', async () => {
+      const response = await request(app.getHttpServer())
+        .get('/api/v1/does-not-exist')
+        .expect(404);
+      expect(response.body).toMatchObject({ code: 'NOT_FOUND' });
+    });
   });
 
   describe('with an unreachable database', () => {
-    let app: INestApplication<App>;
+    let app: NestExpressApplication;
 
     beforeAll(async () => {
-      app = await createApp({
-        ...env,
+      app = await createTestApp({
         DATABASE_URL: 'postgresql://nobody:nothing@127.0.0.1:1/unreachable',
       });
     });

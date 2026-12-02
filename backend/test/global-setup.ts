@@ -4,6 +4,7 @@ import { loadEnv } from 'vite';
 import { parseEnv } from '../src/config/env.js';
 
 const TEST_DATABASE_SUFFIX = '_test';
+const RESET_SCHEMA_SQL = 'DROP SCHEMA public CASCADE; CREATE SCHEMA public;';
 
 export default function setup(): void {
   const env = { ...process.env, ...loadEnv('test', process.cwd(), '') };
@@ -15,6 +16,11 @@ export default function setup(): void {
     );
   }
   const prismaCli = resolve('node_modules/prisma/build/index.js');
+  execFileSync(process.execPath, [prismaCli, 'db', 'execute', '--stdin'], {
+    env,
+    input: RESET_SCHEMA_SQL,
+    stdio: ['pipe', 'inherit', 'inherit'],
+  });
   execFileSync(process.execPath, [prismaCli, 'migrate', 'deploy'], {
     env,
     stdio: 'inherit',

@@ -9,6 +9,12 @@ describe('parseEnv', () => {
       PORT: 3000,
       DATABASE_URL: databaseUrl,
       DATABASE_POOL_MAX: 5,
+      TRUST_PROXY: 'loopback',
+      COOKIE_SECURE: true,
+      SESSION_ABSOLUTE_TIMEOUT_MINUTES: 480,
+      SESSION_IDLE_TIMEOUT_MINUTES: 30,
+      AUTH_MAX_FAILED_LOGINS: 5,
+      AUTH_LOCKOUT_MINUTES: 15,
     });
   });
 
@@ -19,12 +25,24 @@ describe('parseEnv', () => {
         PORT: '4000',
         DATABASE_URL: databaseUrl,
         DATABASE_POOL_MAX: '10',
+        TRUST_PROXY: '1',
+        COOKIE_SECURE: 'false',
+        SESSION_ABSOLUTE_TIMEOUT_MINUTES: '600',
+        SESSION_IDLE_TIMEOUT_MINUTES: '15',
+        AUTH_MAX_FAILED_LOGINS: '3',
+        AUTH_LOCKOUT_MINUTES: '30',
       }),
     ).toEqual({
       NODE_ENV: 'production',
       PORT: 4000,
       DATABASE_URL: databaseUrl,
       DATABASE_POOL_MAX: 10,
+      TRUST_PROXY: '1',
+      COOKIE_SECURE: false,
+      SESSION_ABSOLUTE_TIMEOUT_MINUTES: 600,
+      SESSION_IDLE_TIMEOUT_MINUTES: 15,
+      AUTH_MAX_FAILED_LOGINS: 3,
+      AUTH_LOCKOUT_MINUTES: 30,
     });
   });
 
@@ -67,6 +85,18 @@ describe('parseEnv', () => {
     expect(() =>
       parseEnv({ DATABASE_URL: databaseUrl, DATABASE_POOL_MAX: max }),
     ).toThrow('Invalid environment configuration: DATABASE_POOL_MAX');
+  });
+
+  it.each([
+    ['COOKIE_SECURE', 'maybe'],
+    ['SESSION_ABSOLUTE_TIMEOUT_MINUTES', '4'],
+    ['SESSION_IDLE_TIMEOUT_MINUTES', '0'],
+    ['AUTH_MAX_FAILED_LOGINS', '0'],
+    ['AUTH_LOCKOUT_MINUTES', '1441'],
+  ])('rejects invalid %s %s', (name, value) => {
+    expect(() =>
+      parseEnv({ DATABASE_URL: databaseUrl, [name]: value }),
+    ).toThrow(`Invalid environment configuration: ${name}`);
   });
 
   it('does not include rejected values in the error message', () => {

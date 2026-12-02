@@ -40,3 +40,16 @@ export function uniqueSuffix(): string {
 export function tokenHash(): Uint8Array<ArrayBuffer> {
   return new Uint8Array(randomBytes(32));
 }
+
+export async function expectViolation(
+  operation: Promise<unknown>,
+  constraint: string,
+): Promise<void> {
+  const error: unknown = await operation.then(
+    () => undefined,
+    (reason: unknown) => reason,
+  );
+  expect(error, `expected ${constraint} to be violated`).toBeInstanceOf(Error);
+  const details = JSON.stringify(error, Object.getOwnPropertyNames(error));
+  expect(details).toContain(constraint);
+}

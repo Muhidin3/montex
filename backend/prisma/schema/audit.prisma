@@ -1,0 +1,36 @@
+enum HttpMethod {
+  GET
+  POST
+  PUT
+  PATCH
+  DELETE
+
+  @@map("http_method")
+}
+
+model AuditLog {
+  id         String      @default(uuid(7)) @db.Uuid
+  createdAt  DateTime    @default(now()) @map("created_at") @db.Timestamptz(3)
+  actorId    String?     @map("actor_id") @db.Uuid
+  sessionId  String?     @map("session_id") @db.Uuid
+  action     String      @db.VarChar(100)
+  entityType String?     @map("entity_type") @db.VarChar(100)
+  entityId   String?     @map("entity_id") @db.Uuid
+  beforeData Json?       @map("before_data") @db.JsonB
+  afterData  Json?       @map("after_data") @db.JsonB
+  metadata   Json?       @db.JsonB
+  httpMethod HttpMethod? @map("http_method")
+  url        String?     @db.VarChar(2048)
+  requestId  String?     @map("request_id") @db.VarChar(64)
+  ipAddress  String?     @map("ip_address") @db.Inet
+  userAgent  String?     @map("user_agent") @db.VarChar(512)
+  deviceId   String?     @map("device_id") @db.VarChar(64)
+
+  actor User? @relation("AuditLogActor", fields: [actorId], references: [id], onDelete: Restrict, onUpdate: Restrict)
+
+  @@id([id, createdAt])
+  @@index([entityType, entityId, createdAt])
+  @@index([actorId, createdAt])
+  @@index([createdAt])
+  @@map("audit_logs")
+}

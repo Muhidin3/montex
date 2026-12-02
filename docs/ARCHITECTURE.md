@@ -847,7 +847,7 @@ flowchart LR
 |---|---|---|
 | Language | **TypeScript** everywhere (strict mode) | One language for web, API, shared logic |
 | Frontend | **Next.js** (App Router, React Server Components where useful) | Decided (D6) |
-| UI kit | **Ant Design** v5 + `@ant-design/charts` | Decided (D6); strong tables, forms, date pickers, RTL/locale support |
+| UI kit | **Ant Design** v6 + `@ant-design/charts` | Decided (D6); strong tables, forms, date pickers, RTL/locale support. v6 per [ADR 0001](adr/0001-ant-design-v6.md) |
 | Data fetching | **TanStack Query** | Caching, retries, optimistic UI on the floor |
 | Forms & validation | AntD Form + **Zod** schemas shared with API | Same validation in browser and server |
 | Backend | **NestJS** | Decided (D7) — modules, DI, guards, interceptors |

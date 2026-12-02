@@ -34,6 +34,7 @@ model User {
   permissionGrants    RolePermission[] @relation("RolePermissionGrantedBy")
   sessions            Session[]        @relation("SessionUser")
   sessionsRevoked     Session[]        @relation("SessionRevokedBy")
+  auditLogs           AuditLog[]       @relation("AuditLogActor")
 
   @@index([createdById])
   @@index([updatedById])
